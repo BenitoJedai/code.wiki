@@ -1,0 +1,8 @@
+Benito Ruben Ortiz Rojas - 19 años - conocido por google, facebook y microsoft con los apodos **MADMEN Y CRASHOVERRIDE O TAMBIEN ZEROCOOL O BENZERO**
+***
+
+**crashoverride** conocido por desarrollar proyectos como **Space**,**ENIAC SMARTPHONE**,**SURFACE OS**,Y muchos mas a los cuales desarrolladores de **Google** **Microsoft** y otros terceros colaboraron con Benito Ortiz en el desarrollo y diseño de la mismo, el joven programador y hacker de nacionalidad paraguaya ha contribuido con mas de 125 ideas que hoy en día se utilizan en plataformas como android, facebook, twitter, microsoft, oracle y otros experimentales pero sin duda alguna uno de sus mas grandes logros que podemos atribuir a este joven innovador y brillante es su creación **AI** (Inteligencia Artificial) en pocas palabras este chico creo un potencial estándar en la industria del software y la tecnología ya que la misma es prácticamente un cerebro humano digital capaz de aprender por si mismo en entornos complicados la misma ha sido de gran ayuda para crashoverride ya que la utilizo como un empleado para ayudarlo a construir sin mayor esfuerzo varios proyectos en los cuales destacan mas son 4:
+***
+**Space** red social capaz de competir contra gigantes como facebook y twitter valor **18.800.000.000 de dolares**
+**Servo** micro estación de radio capaz de emitir señal en un radio de 250km a una velocidad de **1GB/s** valor **5.350.000.000 de dolares**
+Y otros que nos reservamos la información.
